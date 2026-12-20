@@ -1,47 +1,27 @@
-![](https://komarev.com/ghpvc/?username=asifulmamun&label=PROFILE+VISITED++&style=plastic&color=blue)
-![](https://hit.yhype.me/github/profile?user_id=24929452)<br />
-[![GitHub followers](https://img.shields.io/github/followers/asifulmamun?logo=GitHub&style=for-the-badge)][github]
-[![Twitter Follow](https://img.shields.io/twitter/follow/asifulmamun?color=1DA1F2&label=Followers&logo=twitter&style=for-the-badge)][twitter]
+# Hi, I'm Asiful Mamun 👋
 
-### Touch me:
-[<img align="left" alt="Al Mamun | Website" width="28px" src="https://firebasestorage.googleapis.com/v0/b/web-johannesmilke.appspot.com/o/other%2Fsocial%2Fwebsite.png?alt=media" />][website]
-[<img align="left" alt="Al Mamun - asifulmamun | Facebook" width="28px" src="https://firebasestorage.googleapis.com/v0/b/web-johannesmilke.appspot.com/o/other%2Fsocial%2Ffacebook.png?alt=media" />][facebook]<br />
+Software Engineer building fast, clean websites.
 
-### Languages and tools:
-<img align="left" alt="Python" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" />
-<img align="left" alt="HTML5" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" /><br /><br />
+[![Website](https://img.shields.io/badge/Website-asifulmamun.info.bd-20985c?style=for-the-badge&logo=googlechrome&logoColor=white)](https://asifulmamun.info.bd)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-asifulmamun-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asifulmamun)
+[![Email](https://img.shields.io/badge/Email-hello%40asifulmamun.info.bd-e65a4f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hello@asifulmamun.info.bd)
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs?username=asifulmamun&count_private=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
+## Tech I work with
 
-<img align="left" alt="Al Mamun Github Stats" src="https://github-readme-stats.vercel.app/api?username=asifulmamun&show_icons=true" />
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 
-![GitHub streak stats](https://github-readme-streak-stats.herokuapp.com/?user=asifulmamun)
+## Find me
 
-[website]: https://asifulmamun.info.bd
-[twitter]: https://twitter.com/asifulmamun
-[youtube]: https://www.youtube.com/@asifulmamun
-[github]: https://github.com/asifulmamun
-[facebook]: https://facebook.com/profile.asifulmamun.info.bd
-
-<!--
-![GitHub Activity Graph](https://activity-graph.herokuapp.com/graph?username=asifulmamun)
-
-### Hi there 👋
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-<img align="left" alt="Android Studio" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/android/android.png" />
-<img align="left" alt=“Flutter” width="26px" src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" />
-<img align="left" alt=“Firebase” width="26px" src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" />
-<img align="left" alt=“VSCode” width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" alt="Java" width="26px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/java/java.png" />
-<img align="left" alt=“Dart” width="26px" src="https://www.vectorlogo.zone/logos/dartlang/dartlang-icon.svg" />
-[![willianrod's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=asifulmamun)](https://github.com/anuraghazra/github-readme-stats)
--->
+[Website](https://asifulmamun.info.bd) ·
+[GitHub](https://github.com/asifulmamun) ·
+[LinkedIn](https://linkedin.com/in/asifulmamun) ·
+[Fiverr](https://fiverr.com/asifulmamun) ·
+[Upwork](https://www.upwork.com/freelancers/~0129882d627383c362) ·
+[YouTube](https://www.youtube.com/@asifulmamun) ·
+[X / Twitter](https://twitter.com/asifulmamun) ·
+[Facebook](https://facebook.com/profile.asifulmamun.info.bd)
